@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Live Weather Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="app">
+<h1>Live Weather Dashboard</h1>
+<p class="subtitle">Search any city for current weather and a 5-day forecast.</p>
+<form id="searchForm" class="search">
+<input id="cityInput" type="text" placeholder="Enter city, e.g. Chennai" autocomplete="off">
+<button type="submit">Search</button>
+</form>
+<p id="message" class="message">Type a city name and press Search.</p>
+<section id="weatherCard" class="card hidden">
+<h2 id="cityName"></h2>
+<p id="condition" class="condition"></p>
+<p id="temperature" class="temp"></p>
+<div class="details">
+<p>Feels like<br><strong id="feelsLike"></strong></p>
+<p>Humidity<br><strong id="humidity"></strong></p>
+<p>Wind<br><strong id="wind"></strong></p>
+</div>
+</section>
+<section id="forecast" class="forecast hidden">
+<h3>5-Day Forecast</h3>
+<div id="forecastList" class="forecast-list"></div>
+</section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
